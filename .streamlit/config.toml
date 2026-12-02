@@ -1,0 +1,65 @@
+# Configuración de Streamlit para ADEPCOCA Analytics
+# Tema violeta profesional con modo claro y oscuro: el usuario los alterna desde el menú (⋮) › Settings › App theme.
+# La paleta categórica fue validada (separación para daltonismo y contraste) en ambos modos; ver utils/config.py.
+
+[server]
+maxUploadSize = 200
+runOnSave = false
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "full"
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap, sans-serif"
+baseFontSize = 15
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+showSidebarBorder = false
+showWidgetBorder = true
+chartCategoricalColors = ["#7C3AED", "#0D9488", "#D97706", "#DB2777", "#2563EB", "#16A34A"]
+chartSequentialColors = ["#F5F1FE", "#E9DFFD", "#D9C7FC", "#C4A8FA", "#AD87F8", "#9666F5", "#7C3AED", "#6A28D6", "#5B21B6", "#4C1D95"]
+
+[theme.light]
+primaryColor = "#7C3AED"
+backgroundColor = "#F6F5FB"
+secondaryBackgroundColor = "#F3F1FA"
+textColor = "#1E1B2E"
+linkColor = "#6D28D9"
+borderColor = "#E4E0F0"
+dataframeHeaderBackgroundColor = "#F5F2FD"
+dataframeBorderColor = "#ECE9F5"
+violetColor = "#7C3AED"
+greenColor = "#16A34A"
+blueColor = "#2563EB"
+orangeColor = "#D97706"
+redColor = "#DC2626"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F1FC"
+borderColor = "#ECE9F4"
+
+[theme.dark]
+primaryColor = "#9061F9"
+backgroundColor = "#0F0D17"
+secondaryBackgroundColor = "#1F1B2E"
+textColor = "#ECEAF4"
+linkColor = "#B79CFB"
+borderColor = "#2D2840"
+dataframeHeaderBackgroundColor = "#221E33"
+dataframeBorderColor = "#2B2640"
+violetColor = "#9061F9"
+greenColor = "#1AA557"
+blueColor = "#3B82F6"
+orangeColor = "#D97706"
+redColor = "#EF4444"
+
+[theme.dark.sidebar]
+backgroundColor = "#14111F"
+secondaryBackgroundColor = "#211D30"
+borderColor = "#2B2640"

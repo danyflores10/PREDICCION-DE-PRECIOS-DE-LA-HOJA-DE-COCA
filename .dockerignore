@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+data/raw/*
+data/processed/*
+models/*.joblib
+dataset_cafe_sintetico_2010_2026.csv
